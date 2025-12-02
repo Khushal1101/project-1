@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Task Manager App</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<button id="themeToggle" class="theme-btn">🌙 Dark Mode</button>
+
+<div class="container">
+<h2>Task Manager</h2>
+
+<div class="task-input">
+  <input type="text" id="taskInput" placeholder="Enter a new task" />
+
+  <!-- 📅 Calendar added -->
+  <input type="date" id="taskDate" />
+
+  <button id="addTaskBtn">Add</button>
+</div>
+
+<div class="filters">
+<button data-filter="today" class="filter-btn active">Today</button>
+<button data-filter="all" class="filter-btn">All</button>
+<button data-filter="pending" class="filter-btn">Pending</button>
+<button data-filter="completed" class="filter-btn">Completed</button>
+</div>
+
+<ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
